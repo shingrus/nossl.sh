@@ -229,7 +229,7 @@
       return Math.random().toString(36).slice(2, 14);
     };
 
-    const buildFreeGeoUrl = (ip) => `/free-geo-ip?${encodeURIComponent(ip)}`;
+    const buildFreeGeoUrl = (ip) => `https://openipdata.org/?${encodeURIComponent(ip)}`;
 
     const setBeaconResolver = (value, {linkToGeo = false, resolverName = '', resolverLink = ''} = {}) => {
       if (!beaconResolverEl) {
